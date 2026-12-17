@@ -1,0 +1,101 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "awardGroup": {
+        "type": "string"
+      },
+      "awardId": {
+        "type": "string"
+      },
+      "recipientName": {
+        "type": "string"
+      },
+      "awardAmountUsd": {
+        "type": "number"
+      },
+      "awardingAgency": {
+        "type": "string"
+      },
+      "awardingSubAgency": {
+        "type": "string"
+      },
+      "startDate": {
+        "type": "string"
+      },
+      "endDate": {
+        "type": "string"
+      },
+      "location": {
+        "type": "string"
+      },
+      "description": {
+        "type": "string"
+      },
+      "awardUrl": {
+        "type": "string"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Federal Awards Overview",
+      "transformation": {
+        "fields": [
+          "awardId",
+          "recipientName",
+          "awardAmountUsd",
+          "awardingAgency",
+          "awardingSubAgency",
+          "startDate",
+          "location",
+          "description",
+          "awardUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "awardId": {
+            "label": "Award ID",
+            "format": "text"
+          },
+          "recipientName": {
+            "label": "Recipient",
+            "format": "text"
+          },
+          "awardAmountUsd": {
+            "label": "Amount (USD)",
+            "format": "number"
+          },
+          "awardingAgency": {
+            "label": "Awarding Agency",
+            "format": "text"
+          },
+          "awardingSubAgency": {
+            "label": "Sub-Agency",
+            "format": "text"
+          },
+          "startDate": {
+            "label": "Start Date",
+            "format": "text"
+          },
+          "location": {
+            "label": "Location",
+            "format": "text"
+          },
+          "description": {
+            "label": "Description",
+            "format": "text"
+          },
+          "awardUrl": {
+            "label": "USAspending Link",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "USAspending Intelligence Output",
+  "properties": {
+    "awards": {
+      "type": "string",
+      "title": "Federal Awards Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "runMetrics": {
+      "type": "string",
+      "title": "Run Metrics Summary",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/RUN_METRICS"
+    }
+  }
+}
